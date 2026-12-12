@@ -22,6 +22,13 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Labirin Kunang-Kunang: a lantern keeper crosses three seeded night gardens,
+// gathers three moon shards in each to unchain the moon gate, and escapes by
+// its golden beacon while a fog-of-war map fills in gold behind every step.
+const ENTRY_TITLE = 'Labirin Kunang-Kunang';
+const ENTRY_TAGLINE = 'lantern, moon shards, and a map that remembers';
+console.log(`${ENTRY_TITLE} — ${ENTRY_TAGLINE}`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
